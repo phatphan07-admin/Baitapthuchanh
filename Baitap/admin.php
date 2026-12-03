@@ -6,7 +6,7 @@ $sanPham = docSanPham();
 $thongBao = "";
 $spSua = null;
 
-// ================= THÊM SẢN PHẨ =================
+// ================= THÊM SẢN PHẨM =================
 if (isset($_POST["btnThem"])) {
 
     $ten = trim($_POST["ten"]);
@@ -119,7 +119,7 @@ $sanPham = docSanPham();
 
         <div class="card-body">
 
-            <form method="POST">
+            <form method="POST">    
 
                 <!-- ID khi sửa -->
                 <?php if ($spSua != null) { ?>
@@ -205,7 +205,7 @@ $sanPham = docSanPham();
 
             <table class="table table-bordered table-hover align-middle">
 
-                <thead class="table-dark">
+                <thead class="table-light">
                     <tr>
                         <th>ID</th>
                         <th>Hình</th>
