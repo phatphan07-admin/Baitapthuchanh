@@ -26,8 +26,9 @@ class Student extends Person {
         parent::showinfo();
         echo "Mã sinh viên: " . $this->studentId . "<br>";
     }
-}$student = new Student("Nguyen Van A", 20, "S001");
-$student->showinfo();
+}
 
+$student = new Student("Phan Xuân Phát", 20, "S001");
+$student->showinfo();
 
 ?>
